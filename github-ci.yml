@@ -1,0 +1,7 @@
+create_file:
+  image: alpine
+  script:
+    - echo "Creating a file"
+    - mkdir build
+    - touch build/somefile.txt
+
